@@ -1,0 +1,14 @@
+{
+  "name": "glm4v-image-analyzer",
+  "version": "1.0.0",
+  "description": "用智谱 GLM-4V 识别图片文字并返回结构化 JSON",
+  "main": "glm4v.js",
+  "scripts": {
+    "test": "node test.js",
+    "test:image": "node test.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {}
+}
